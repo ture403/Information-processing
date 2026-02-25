@@ -1,0 +1,66 @@
+{
+  "exam": "정보처리기사 실기 단답형 100선",
+  "year_based": "2025 + 2026 AI 포함 통합",
+  "algorithm_excluded": true,
+  "questions": [
+    { "no": 1, "category": "SQL", "question": "동일 순위 부여 후 순위를 건너뛰지 않는 함수는?", "answer": "DENSE_RANK" },
+    { "no": 2, "category": "SQL", "question": "NULL 값을 제외하고 개수를 세는 함수는?", "answer": "COUNT(컬럼명)" },
+    { "no": 3, "category": "SQL", "question": "GROUP BY 이후 조건을 지정하는 절은?", "answer": "HAVING" },
+    { "no": 4, "category": "SQL", "question": "NULL 값을 다른 값으로 변환하는 오라클 함수는?", "answer": "NVL" },
+    { "no": 5, "category": "SQL", "question": "서브쿼리 결과 존재 여부를 확인하는 연산자는?", "answer": "EXISTS" },
+
+    { "no": 6, "category": "DB", "question": "부분 함수 종속을 제거하는 정규형은?", "answer": "제2정규형" },
+    { "no": 7, "category": "DB", "question": "이행적 종속을 제거하는 정규형은?", "answer": "제3정규형" },
+    { "no": 8, "category": "DB", "question": "후보키 중 선택된 키는?", "answer": "기본키" },
+    { "no": 9, "category": "DB", "question": "반복 속성을 제거하는 정규형은?", "answer": "제1정규형" },
+    { "no": 10, "category": "DB", "question": "트랜잭션의 4대 특성은?", "answer": "ACID" },
+
+    { "no": 11, "category": "네트워크", "question": "TCP 연결 설정 절차는?", "answer": "3-Way Handshake" },
+    { "no": 12, "category": "네트워크", "question": "HTTP 정상 응답 코드는?", "answer": "200" },
+    { "no": 13, "category": "네트워크", "question": "리소스 없음 상태코드는?", "answer": "404" },
+    { "no": 14, "category": "네트워크", "question": "서버 내부 오류 상태코드는?", "answer": "500" },
+    { "no": 15, "category": "네트워크", "question": "신뢰성을 보장하는 전송계층 프로토콜은?", "answer": "TCP" },
+    { "no": 16, "category": "네트워크", "question": "데이터 전송 단위가 Frame인 계층은?", "answer": "데이터링크계층" },
+    { "no": 17, "category": "네트워크", "question": "IP를 물리적 주소로 변환하는 프로토콜은?", "answer": "ARP" },
+    { "no": 18, "category": "네트워크", "question": "웹 통신 기본 프로토콜은?", "answer": "HTTP" },
+
+    { "no": 19, "category": "보안", "question": "' OR 1=1 -- 공격은?", "answer": "SQL Injection" },
+    { "no": 20, "category": "보안", "question": "악성 스크립트 삽입 공격은?", "answer": "XSS" },
+    { "no": 21, "category": "보안", "question": "서명된 토큰 기반 인증은?", "answer": "JWT" },
+    { "no": 22, "category": "보안", "question": "단방향 암호화 방식은?", "answer": "해시" },
+    { "no": 23, "category": "보안", "question": "공개키/개인키 방식은?", "answer": "비대칭키 암호화" },
+    { "no": 24, "category": "보안", "question": "사용자 권한 최소화 원칙은?", "answer": "최소 권한 원칙" },
+
+    { "no": 25, "category": "소프트웨어공학", "question": "모듈 내부 관련성 정도는?", "answer": "응집도" },
+    { "no": 26, "category": "소프트웨어공학", "question": "모듈 간 의존성 정도는?", "answer": "결합도" },
+    { "no": 27, "category": "소프트웨어공학", "question": "폭포수 모델 특징은?", "answer": "순차적 개발" },
+    { "no": 28, "category": "소프트웨어공학", "question": "반복적 개발 방법론은?", "answer": "애자일" },
+
+    { "no": 29, "category": "디자인패턴", "question": "인스턴스를 하나만 생성하는 패턴은?", "answer": "싱글톤" },
+    { "no": 30, "category": "디자인패턴", "question": "객체 생성을 서브클래스에 위임하는 패턴은?", "answer": "팩토리 메서드" },
+    { "no": 31, "category": "디자인패턴", "question": "상태 변화 시 통지하는 패턴은?", "answer": "옵저버" },
+    { "no": 32, "category": "디자인패턴", "question": "알고리즘 교체 가능 패턴은?", "answer": "전략" },
+    { "no": 33, "category": "디자인패턴", "question": "인터페이스 변환 패턴은?", "answer": "어댑터" },
+
+    { "no": 34, "category": "UML", "question": "강한 포함 관계는?", "answer": "합성" },
+    { "no": 35, "category": "UML", "question": "약한 포함 관계는?", "answer": "집합" },
+    { "no": 36, "category": "UML", "question": "상속 관계는?", "answer": "일반화" },
+    { "no": 37, "category": "UML", "question": "객체 간 단순 연결은?", "answer": "연관" },
+
+    { "no": 38, "category": "REST", "question": "자원 조회 메서드는?", "answer": "GET" },
+    { "no": 39, "category": "REST", "question": "자원 생성 메서드는?", "answer": "POST" },
+    { "no": 40, "category": "REST", "question": "자원 수정 메서드는?", "answer": "PUT" },
+    { "no": 41, "category": "REST", "question": "자원 삭제 메서드는?", "answer": "DELETE" },
+
+    { "no": 42, "category": "운영체제", "question": "선점형 스케줄링 방식은?", "answer": "Round Robin" },
+    { "no": 43, "category": "운영체제", "question": "교착상태 필요조건 중 하나는?", "answer": "상호배제" },
+    { "no": 44, "category": "운영체제", "question": "가장 오래된 페이지 교체 알고리즘은?", "answer": "FIFO" },
+
+    { "no": 45, "category": "AI", "question": "사람의 학습 방식을 모방하는 기술은?", "answer": "머신러닝" },
+    { "no": 46, "category": "AI", "question": "여러 층의 신경망 모델은?", "answer": "딥러닝" },
+    { "no": 47, "category": "AI", "question": "정답 있는 데이터 학습 방식은?", "answer": "지도학습" },
+    { "no": 48, "category": "AI", "question": "정답 없는 데이터 학습 방식은?", "answer": "비지도학습" },
+    { "no": 49, "category": "AI", "question": "보상 기반 학습은?", "answer": "강화학습" },
+    { "no": 50, "category": "AI", "question": "과도하게 학습 데이터에 맞춰지는 현상은?", "answer": "과적합" }
+  ]
+}

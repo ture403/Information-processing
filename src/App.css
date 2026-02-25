@@ -1,0 +1,7 @@
+#root {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0;
+  /* 모바일 하단 노치/스와이프 바 영역 대응 */
+  padding-bottom: env(safe-area-inset-bottom);
+}
